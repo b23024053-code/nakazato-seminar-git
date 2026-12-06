@@ -1,0 +1,1 @@
+# nakazato-seminar-git
